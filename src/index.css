@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Hide scrollbar */
+html {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+html::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+  background: url(
+    '/public/frames/1.webp'
+  );
+  background-repeat: no-repeat;
+  background-clip: content-box;
+  overflow-x: hidden;
+}
