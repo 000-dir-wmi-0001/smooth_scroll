@@ -1,5 +1,6 @@
 import ThemedSection from "./components/ThemedSection";
 import { useScrollController } from "./components/ScrollController";
+// import ScrollableContent from "./components/ScrollableContent";
 
 const App = () => {
   const scrollController = useScrollController();
@@ -20,7 +21,37 @@ const App = () => {
         frameCount={635}
         framePath={(i) => `/frames/B/${i}.webp`}
         scrollController={scrollController}
-      />
+      />   
+     {/* {users.map((user) => (
+          <div
+            key={user.id}
+            className="bg-white rounded-lg shadow-md p-4 hover:shadow-xl transition"
+          >
+            <h2 className="text-lg font-semibold text-gray-800">
+              {user.name}
+            </h2>
+
+            <p className="text-sm text-gray-600">
+              {user.email}
+            </p>
+
+            <span
+              className={`inline-block mt-3 px-3 py-1 text-xs font-medium rounded-full
+                ${
+                  user.role === "Admin"
+                    ? "bg-red-100 text-red-600"
+                    : user.role === "Editor"
+                    ? "bg-blue-100 text-blue-600"
+                    : "bg-green-100 text-green-600"
+                }
+              `}
+            >
+              {user.role}
+            </span>
+          </div>
+        ))} */}
+      {/* </ThemedSection> */}
+      
 
       <ThemedSection
         id="section-c"
@@ -34,8 +65,6 @@ const App = () => {
 };
 
 export default App;
-
-
 
 // import SectionImageSequence from "./components/sections/SectionImageSequence";
 
@@ -79,7 +108,6 @@ export default App;
 
 // export default App;
 
-
 // import SectionImageSequence from "./components/sections/SectionImageSequence";
 
 // const App = () => {
@@ -113,7 +141,6 @@ export default App;
 // };
 
 // export default App;
-
 
 // // // import SectionVideo from "./components/sections/SectionVideo";
 

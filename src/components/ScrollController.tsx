@@ -26,7 +26,7 @@ export const useScrollController = () => {
 
     ScrollTrigger.getAll().forEach(trigger => trigger.kill());
 
-    sectionsRef.current.forEach((section, index) => {
+    sectionsRef.current.forEach((section) => {
       // Pin section and animate frames
       ScrollTrigger.create({
         trigger: section.element,

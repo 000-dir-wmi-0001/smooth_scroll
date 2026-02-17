@@ -1,5 +1,3 @@
-import React from "react";
-
 const SectionA = () => {
   return (
     <div className="h-screen w-full bg-radial from-orange-400 via-amber-400 to-yellow-400">
